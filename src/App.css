@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 40px;
+  background: linear-gradient(to right, #8e2de2, #4a00e0);
+}
+
+header h1 {
+  font-size: 3rem;
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+.genres {
+  text-align: center;
+  margin-top: 30px;
+    color: white;
+}
+
+.genres button {
+  margin: 10px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.movies {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.card {
+  background: #1f2937;
+  width: 250px;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px black;
+}
+
+.card h2 {
+  color: #fbbf24;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  background: #000;
+}
+.about,
+.contact {
+  text-align: center;
+  padding: 30px;
+  margin: 20px;
+  background: #1f2937;
+  border-radius: 10px;
+}
+
+.about h2,
+.contact h2 {
+  color: #fbbf24;
+}
+.navbar {
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+.genres h2,
+.trending-title {
+  color: #fbbf24;
+  text-align: center;
+}
+.navbar h2 {
+  color: white;
+}
+.search-container {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.search-bar {
+  width: 350px;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
