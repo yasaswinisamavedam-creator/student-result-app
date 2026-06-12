@@ -148,7 +148,7 @@ function App() {
   <p>
     CineMatch is a movie recommendation system
     developed using React. It helps users discover
-    movies based on their favorite genres.
+    movies based on their favorite genres. Enjoy your watch time!
   </p>
 </section>
 <section className="contact">
